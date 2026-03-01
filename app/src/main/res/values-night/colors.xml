@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tip card colors for dark mode -->
+    <color name="tip_background">#3E2723</color>
+    <color name="tip_border">#5D4037</color>
+    <color name="tip_icon">#FFB74D</color>
+    <color name="tip_text">#FFCC80</color>
+</resources>

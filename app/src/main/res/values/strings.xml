@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Call Recorder</string>
+    <string name="accessibility_service_description">This service automatically clicks Call Assist and then the record button when you receive or make a phone call on your Pixel device. It only monitors the Phone app and does not access any other apps or personal information.</string>
+    <string name="voip_accessibility_service_description">This service detects VoIP calls (WhatsApp, Instagram, Messenger, Telegram, Snapchat, Discord, Signal, Viber) and automatically records the audio. It monitors these apps for active calls and captures audio using the microphone.</string>
+</resources>
